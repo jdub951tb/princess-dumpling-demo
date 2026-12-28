@@ -117,4 +117,4 @@ var els=document.querySelectorAll('#menu [data-price]');
 d.items.forEach(function(it,i){var el=els[i];if(!el)return;el.dataset.price=it.price.toFixed(2);el.textContent=it.display||('$'+it.price.toFixed(2));el.title=it.source+' · checked '+d.lastChecked;});
 }).catch(function(){});})();
 </script>
-</body></html>
+<script defer src="../analytics.js"></script></body></html>
