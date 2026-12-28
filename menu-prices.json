@@ -3,26 +3,27 @@
   "lastChecked": "2026-12-27",
   "sources": [
     {
-      "name": "Google Business Profile / Places audit",
-      "note": "Checked Dec 27, 2026: profile offerings (pork/chocolate/crab/chicken xiao long bao, pan-fried dumplings/buns, spicy wontons, walnut shrimp, crab roe noodles, lobster noodles) list dish names with NO prices; no usable priced GBP menu section found. Only Google-surfaced priced item verified: Orange Chicken $19.99 via HungryPanda listing on Google (Jeffrey screenshot Dec 27, 2026). Freshness rule: Google prices >2 months old (before 2026-10-27) or undated are not used; none qualified except Orange Chicken screenshot dated 2026-12-27."
+      "name": "Google menu (via HungryPanda)",
+      "note": "Orange Chicken $19.99, Jeffrey screenshot Dec 27, 2026. Google profile/Places offerings checked Dec 27, 2026 list dish names with NO prices and no priced GBP menu section is publicly accessible; full Google-displayed provider menu could not be retrieved without the app/owner access. Google prices >2 months old (before 2026-10-27) or undated are not used."
+    },
+    {
+      "name": "In-store menu via Eat in SGV",
+      "url": "https://www.youtube.com/watch?v=C9kK3fqD1Jo",
+      "note": "Dec 2026 in-store menu prices ('at menu prices', 'Prices as of December 2026', video updated ~Dec 12, 2026): Seared Beef Short Rib $39.95, Pork Cutlet & Egg Fried Rice $18.95, Braised Beef Noodle Soup $16.95, Chive & Pork Pan-Fried Dumplings $12.95, Beef Roll $10.95, Chocolate XLB $9.95, Cucumber Salad $6.95. All cheaper than Fantuan; switched Dec 27, 2026."
     },
     {
       "name": "Fantuan online menu",
       "url": "https://www.fantuan.ca/en-US/store/princess-dumpling-house/us-1442621690",
-      "note": "69 of 71 prices, re-fetched Dec 27, 2026; every price matches site exactly. Orange Chicken and Wuxi giant soup dumpling not on Fantuan."
-    },
-    {
-      "name": "HungryPanda via Google",
-      "note": "Orange Chicken $19.99 only."
+      "note": "Last resort only where no Google-displayed or fresh in-store price exists: 62 items, re-fetched Dec 27, 2026. Fantuan prices run higher than in-store on every item where both are known."
     },
     {
       "name": "LA Post",
       "url": "https://lapost.us/?p=83971",
-      "note": "Wuxi-style giant soup dumpling about $9 (approximate, not a Google/Fantuan price)."
+      "note": "Wuxi-style giant soup dumpling about $9, Sep 3, 2026 (approx.; older than 2 months, kept only because no fresher price exists — owner to confirm)."
     },
     {
-      "name": "In-store",
-      "note": "Online prices may exceed in-store, e.g. Seared Beef Short Rib $39.95 in-store vs $46.99 online; Chocolate XLB $9.95 in-store vs $11.99 online (Dec 2026)."
+      "name": "Rejected as stale (>2 months)",
+      "note": "Foodmento Crab Roe XLB $18 and Pan-Fried Pork Bun $15 (photo timestamps Oct 19, 2026); Instagram reel Lobster Noodle Soup $26.95 (Oct 21, 2026). Not used per freshness rule. Reviewer-claimed XLB $13.99: no source found, not used."
     }
   ],
   "dynamicNote": "Google profile exposes no priced menu API/section (offerings only, no prices) and Fantuan/HungryPanda have no public price API. This file is the single dynamic source the website loads at runtime; refresh it from Fantuan/HungryPanda/Google ordering providers (or owner POS) and all three language pages update without editing HTML. Static HTML prices remain as fallback if fetch fails.",
@@ -125,9 +126,9 @@
     },
     {
       "name": "Chive & Pork Pan-Fried Dumplings (8)",
-      "price": 15.99,
-      "display": "$15.99",
-      "source": "Fantuan online menu"
+      "price": 12.95,
+      "display": "$12.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Shrimp & Kurobuta Pork Wonton Soup (8)",
@@ -161,9 +162,9 @@
     },
     {
       "name": "Cucumber Salad",
-      "price": 8.99,
-      "display": "$8.99",
-      "source": "Fantuan online menu"
+      "price": 6.95,
+      "display": "$6.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Shrimp Egg Rolls (3)",
@@ -191,15 +192,15 @@
     },
     {
       "name": "Beef Roll (4)",
-      "price": 12.99,
-      "display": "$12.99",
-      "source": "Fantuan online menu"
+      "price": 10.95,
+      "display": "$10.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Braised Beef Noodle Soup",
-      "price": 19.99,
-      "display": "$19.99",
-      "source": "Fantuan online menu"
+      "price": 16.95,
+      "display": "$16.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Spicy Beef Noodle Soup",
@@ -251,9 +252,9 @@
     },
     {
       "name": "Pork Cutlet & Egg Fried Rice",
-      "price": 21.99,
-      "display": "$21.99",
-      "source": "Fantuan online menu"
+      "price": 18.95,
+      "display": "$18.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Rice Cakes with Kurobuta Pork",
@@ -293,9 +294,9 @@
     },
     {
       "name": "Seared Beef Short Rib",
-      "price": 46.99,
-      "display": "$46.99",
-      "source": "Fantuan online menu"
+      "price": 39.95,
+      "display": "$39.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Sweet & Sour Baby Back Ribs (Pork)",
@@ -349,7 +350,7 @@
       "name": "Orange Chicken",
       "price": 19.99,
       "display": "$19.99",
-      "source": "HungryPanda via Google profile"
+      "source": "Google menu (via HungryPanda), checked 2026-12-27"
     },
     {
       "name": "Mapo Tofu with Pork",
@@ -377,9 +378,9 @@
     },
     {
       "name": "Chocolate Xiao Long Bao (6)",
-      "price": 11.99,
-      "display": "$11.99",
-      "source": "Fantuan online menu"
+      "price": 9.95,
+      "display": "$9.95",
+      "source": "In-store menu via Eat in SGV (Dec 2026)"
     },
     {
       "name": "Taro Xiao Long Bao (6)",
@@ -454,6 +455,6 @@
       "source": "Fantuan online menu"
     }
   ],
-  "primarySource": "Fantuan online menu (69 items) + HungryPanda via Google profile (Orange Chicken); Google profile offerings carry no prices",
-  "freshnessRule": "Google-profile prices used only if dated on/after 2026-10-27 (within 2 months of 2026-12-27); older or undated Google prices rejected. Orange Chicken $19.99: HungryPanda via Google, Jeffrey screenshot 2026-12-27 (within window). Google profile offerings: no prices, no date to use. Fantuan menu re-fetched 2026-12-27."
+  "primarySource": "Google menu price where Google displays one (Orange Chicken via HungryPanda); otherwise lowest verified fresh price: in-store menu Dec 2026 (7 items), else Fantuan online menu (62 items, last resort — Fantuan runs higher than in-store)",
+  "freshnessRule": "Prices used only if dated on/after 2026-10-27 (within 2 months of 2026-12-27) or live-checked 2026-12-27; older/undated rejected (Wuxi ~$9 Sep 2026 approx. flagged exception, no fresher source)."
 }
