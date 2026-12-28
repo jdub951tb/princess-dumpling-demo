@@ -1,9 +1,8 @@
 /* Princess Dumpling privacy-first click tracking.
    - No cookies, no localStorage, no fingerprinting, no personal data.
    - Honors Do Not Track / Global Privacy Control.
-   - Disabled until an Umami website ID is configured below.
-   To enable: create free Umami Cloud site, paste its Website ID. */
-window.PD_ANALYTICS = window.PD_ANALYTICS || { umamiWebsiteId: "", umamiScript: "https://cloud.umami.is/script.js" };
+   - Active: Umami Cloud (free) Website ID configured below, Dec 27, 2026. */
+window.PD_ANALYTICS = window.PD_ANALYTICS || { umamiWebsiteId: "70ee4e28-dbe9-4b2a-9987-0fa537c6c122", umamiScript: "https://cloud.umami.is/script.js" };
 (function(){
   var cfg=window.PD_ANALYTICS;
   if(!cfg.umamiWebsiteId) return;
