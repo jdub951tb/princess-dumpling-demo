@@ -1,0 +1,449 @@
+{
+  "restaurant": "Princess Dumpling, 18922 Gale Ave, Ste A, Rowland Heights, CA 91748",
+  "lastChecked": "2026-12-27",
+  "sources": [
+    {
+      "name": "Google Business Profile menu (primary)",
+      "note": "Primary price source, checked Dec 27, 2026. Google menu items are platform-sourced (HungryPanda listing shown on profile, e.g. Orange Chicken $19.99)."
+    },
+    {
+      "name": "Fantuan (verification)",
+      "url": "https://www.fantuan.ca/en-US/store/princess-dumpling-house/us-1442621690",
+      "note": "Cross-checked Dec 27, 2026; all Fantuan prices match site. Orange Chicken not on Fantuan."
+    },
+    {
+      "name": "In-store",
+      "note": "Online prices may exceed in-store, e.g. Seared Beef Short Rib $39.95 in-store vs $46.99 online (Dec 2026)."
+    }
+  ],
+  "dynamicNote": "Google does not offer a public live GBP menu API without owner authorization/API key, and Fantuan/HungryPanda have no public price API. This file is the single dynamic source the website loads at runtime; refresh it from GBP/Fantuan/HungryPanda (or owner POS) and all three language pages update without editing HTML. Static HTML prices remain as fallback if fetch fails.",
+  "items": [
+    {
+      "name": "Kurobuta Pork Xiao Long Bao (8)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Crab Roe & Kurobuta Pork Xiao Long Bao (6)",
+      "price": 20.99,
+      "display": "$20.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chicken Xiao Long Bao (8)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Lobster & Kurobuta Pork Xiao Long Bao (6)",
+      "price": 20.99,
+      "display": "$20.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Wuxi-Style Giant Soup Dumpling",
+      "price": 9.0,
+      "display": "~$9.00",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Three Fresh Dumplings — Pork, Shrimp & Chive (10)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Cabbage & Pork Dumplings (10)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Beef Steamed Dumplings (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Vegetarian Steamed Dumplings (10)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chive & Pork Dumplings (10)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chicken Dumplings (10)",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Pan-Fried Pork Bun — Sheng Jian Bao (6)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Beef Pan-Fried Dumplings (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chive Fried Pocket (3)",
+      "price": 15.99,
+      "display": "$15.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Pork Pan-Fried Dumplings (8)",
+      "price": 15.99,
+      "display": "$15.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chicken Pan-Fried Dumplings (8)",
+      "price": 15.99,
+      "display": "$15.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chive & Pork Pan-Fried Dumplings (8)",
+      "price": 15.99,
+      "display": "$15.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shrimp & Kurobuta Pork Wonton Soup (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shrimp & Kurobuta Pork Spicy Wontons (8)",
+      "price": 18.99,
+      "display": "$18.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chicken Spicy Wontons (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Vegetable & Kurobuta Pork Spicy Wontons (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Vegetarian Spicy Wontons (8)",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Cucumber Salad",
+      "price": 8.99,
+      "display": "$8.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shrimp Egg Rolls (3)",
+      "price": 9.99,
+      "display": "$9.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Signature Salad",
+      "price": 8.99,
+      "display": "$8.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Popcorn Chicken",
+      "price": 11.99,
+      "display": "$11.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Scallion Pancake",
+      "price": 9.99,
+      "display": "$9.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Beef Roll (4)",
+      "price": 12.99,
+      "display": "$12.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Braised Beef Noodle Soup",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Spicy Beef Noodle Soup",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Lobster Noodle Soup",
+      "price": 31.99,
+      "display": "$31.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Scallion Oil Noodles",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Noodles with Minced Kurobuta Pork",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Noodles with Minced Beef & Sichuan Peppers",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Dan Dan Noodles with Pork",
+      "price": 16.99,
+      "display": "$16.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shrimp Fried Noodles",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Black Pepper Beef Stir-Fried Udon",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Pork Cutlet & Egg Fried Rice",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Rice Cakes with Kurobuta Pork",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shrimp Fried Rice",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Rice Cakes with Shrimp",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Dried Scallop & Egg White Fried Rice",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Steamed Rice (per person)",
+      "price": 2.99,
+      "display": "$2.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Seared Beef Short Rib",
+      "price": 46.99,
+      "display": "$46.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Sweet & Sour Baby Back Ribs (Pork)",
+      "price": 18.99,
+      "display": "$18.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Black Pepper Beef Cubes",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Walnut Shrimp",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Salt & Pepper Squid",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Garlic Green Beans",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Garlic Baby Bok Choy",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Shanghai Braised Pork Belly",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Kung Pao Chicken",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Orange Chicken",
+      "price": 19.99,
+      "display": "$19.99",
+      "source": "HungryPanda via Google Business Profile"
+    },
+    {
+      "name": "Mapo Tofu with Pork",
+      "price": 18.99,
+      "display": "$18.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Garlic Taiwan Cabbage",
+      "price": 17.99,
+      "display": "$17.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Crab Meat & Fish Maw Soup",
+      "price": 21.99,
+      "display": "$21.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Hot & Sour Soup",
+      "price": 18.99,
+      "display": "$18.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Chocolate Xiao Long Bao (6)",
+      "price": 11.99,
+      "display": "$11.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Taro Xiao Long Bao (6)",
+      "price": 9.99,
+      "display": "$9.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Black Sesame Xiao Long Bao (6)",
+      "price": 11.99,
+      "display": "$11.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Red Bean Xiao Long Bao (6)",
+      "price": 9.99,
+      "display": "$9.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Passion Fruit Green Tea",
+      "price": 6.5,
+      "display": "$6.50",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Thai Tea",
+      "price": 6.5,
+      "display": "$6.50",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Lychee Green Tea",
+      "price": 6.5,
+      "display": "$6.50",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Strawberry Lychee Green Tea",
+      "price": 6.5,
+      "display": "$6.50",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Coke",
+      "price": 3.25,
+      "display": "$3.25",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Diet Coke",
+      "price": 3.25,
+      "display": "$3.25",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Sprite",
+      "price": 3.25,
+      "display": "$3.25",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "8 Kurobuta Pork Xiao Long Bao + Signature Side + Drink",
+      "price": 24.99,
+      "display": "$24.99",
+      "source": "Google Business Profile / Fantuan verified"
+    },
+    {
+      "name": "Dan Dan Noodles + Cucumber Salad + Drink",
+      "price": 24.99,
+      "display": "$24.99",
+      "source": "Google Business Profile / Fantuan verified"
+    }
+  ],
+  "primarySource": "Google Business Profile"
+}
